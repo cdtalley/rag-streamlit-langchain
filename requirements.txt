@@ -5,4 +5,4 @@ streamlit>=1.36
 transformers>=4.44
 sentence-transformers>=3.0
 faiss-cpu>=1.8
-pytest>=8.0
+pytest>=9.2.0
