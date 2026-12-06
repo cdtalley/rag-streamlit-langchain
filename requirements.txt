@@ -1,0 +1,8 @@
+pandas>=2.2
+numpy>=1.26
+torch>=2.2
+streamlit>=1.36
+transformers>=4.44
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+pytest>=8.0

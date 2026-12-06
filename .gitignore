@@ -1,0 +1,24 @@
+# Secrets and local env
+.env
+.env.*
+*.pem
+*.key
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+# Local data dumps
+*.dump
+*.sql.gz
+*.sqlite
+*.sqlite3
+# OS
+.DS_Store
