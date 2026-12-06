@@ -1,2 +1,9 @@
 # rag-streamlit-langchain
-Local Retrieval-Augmented Generation (RAG) with LangChain &amp; GPT-2 This project demonstrates an end-to-end RAG pipeline using FAISS for vector search and a local GPT-2 model—no external APIs required. A Streamlit app that showcases how to embed, retrieve, and generate answers from a synthetic healthcare dataset.
+Local retrieval-augmented generation over a synthetic hospital-charges dataset: sentence-transformer embeddings, FAISS vector search and a local GPT-2 generator, served through a Streamlit app. No external APIs or keys required.
+
+```bash
+pip install streamlit torch transformers sentence-transformers faiss-cpu langchain pandas numpy
+streamlit run Streamlit_Langchain_RAG_LLM.py
+```
+
+For a local-first RAG platform with enforced citations and a measured retrieval ablation, see [DocuMind](https://github.com/cdtalley/DocuMind).
