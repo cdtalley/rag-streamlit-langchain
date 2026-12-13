@@ -20,38 +20,7 @@ CSV_PATH = "hospital_charges.csv"
 # Data + FAISS Index
 # -----------------------------------
 
-def generate_mock_data(csv_path: str):
-    """Generate a small synthetic dataset resembling hospital charge data."""
-    if not os.path.exists(csv_path):
-        data = {
-            "Provider_Name": [
-                "General Hospital A",
-                "Specialized Cardiac Center B",
-                "Rural Community Clinic C",
-                "Urban Medical Facility D"
-            ],
-            "DRG_Definition": [
-                "Cardiac Procedures",
-                "Orthopedic Procedures",
-                "Cardiac Procedures",
-                "Pediatric Procedures"
-            ],
-            "Average_Covered_Charges": [15000, 12000, 18000, 8000]
-        }
-        df_mock = pd.DataFrame(data)
-        df_mock.to_csv(csv_path, index=False)
-        print(f"Mock data created at {csv_path}.")
-
-
-def load_data(csv_path: str) -> pd.DataFrame:
-    """Load the dataset as a pandas DataFrame."""
-    if not os.path.exists(csv_path):
-        generate_mock_data(csv_path)
-
-    df = pd.read_csv(csv_path)
-    df.columns = [c.replace(' ', '_') for c in df.columns]
-    df = df.dropna(axis=0, how='any')
-    return df
+from hospital_data import generate_mock_data, load_data
 
 
 def create_faiss_index(df: pd.DataFrame, text_cols: List[str]):
